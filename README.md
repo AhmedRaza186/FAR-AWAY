@@ -30,16 +30,16 @@ Add items, mark them as packed, sort them, and keep everything organized before 
 ---
 
 ## 📂 Project Structure
-src/
-│
-├── components/
-│ ├── header/
-│ ├── userInput/
-│ ├── main/
-│ └── footer/
-│
-├── App.jsx
-└── main.jsx
+- src/
+- │
+- ├── components/
+- │ ├── header/
+- │ ├── userInput/
+- │ ├── main/
+- │ └── footer/
+- │
+- ├── App.jsx
+- └── main.jsx
 
 ---
 
